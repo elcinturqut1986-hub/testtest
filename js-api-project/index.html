@@ -1,0 +1,119 @@
+<!Doctype html>
+
+<!-- HTML sənədinin dili -->
+<html lang="az">
+
+  <head>
+
+    <!-- Simvolların UTF-8 olacağını bildirir -->
+    <meta charset="UTF-8" />
+
+
+    <!-- Responsive dizayn üçün -->
+    <!-- Mobil cihazlarda düzgün ölçü göstərir -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+
+    <!-- Saytın browser tabında görünən adı -->
+    <title>Js API</title>
+
+    <!-- Tailwind CSS -->
+    <!-- Hazır utility class-lar verir -->
+    <!-- Dizayn və stil üçün istifadə olunur -->
+    <script src="https://cdn.tailwindcss.com"></script>
+
+    <!-- Font Awesome -->
+    <!-- Icon istifadə etmək üçün -->
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"
+    />
+
+    <!-- Favicon -->
+    <!-- Browserdə 404 favicon xətasının qarşısını alır -->
+    <link rel="icon" href="data:," />
+
+
+    <!-- Öz CSS faylımızı qoşuruq -->
+    <link rel="stylesheet" href="./assets/css/style.css" />
+
+  </head>
+
+  <body>
+
+    <!-- Əsas konteyner -->
+    <!-- mx-auto => ortalayır -->
+    <!-- my-10 => yuxarı-aşağı margin -->
+    <!-- w-[500px] => eni 500px -->
+    <!-- border => çərçivə -->
+    <!-- p-3 => padding -->
+    <!-- rounded => yumru künc -->
+    <div class="mx-auto my-10 w-[500px] border border-gray-300 p-3 rounded">
+
+      <!-- Axtarış hissəsi -->
+      <div class="flex items-center mb-5 border border-gray-300 h-[40px] px-3 rounded">
+
+       <!-- Axtarış inputu -->
+      <input
+      id="searchInput"
+      type="text"
+      class="h-full w-full outline-none"
+      placeholder="Axtar..."
+      />
+
+
+        <!-- Axtarış iconu -->
+        <i class="fa-solid fa-magnifying-glass"></i>
+
+      </div>
+
+      <!-- User kartları buraya əlavə olunur -->
+      <!-- JS ilə innerHTML vasitəsilə doldurulur -->
+      <div id="userContainer"></div>
+
+    </div>
+
+    <!-- Modal -->
+    <!-- hidden => əvvəlcə gizlidir -->
+    <!-- fixed => ekrana sabitlənir -->
+    <!-- inset-0 => bütün ekranı tutur -->
+    <!-- bg-black/70 => qaranlıq overlay -->
+    <div 
+      id="modal" 
+      class="fixed inset-0 bg-black/70 flex items-center justify-center hidden"
+    >
+
+      <!-- Modal qutusu -->
+      <div class="w-[600px] bg-white rounded">
+
+        <!-- Modal başlıq hissəsi -->
+        <div class="p-3 border-b border-gray-300 flex items-center justify-between">
+
+          <!-- Modal başlığı -->
+          <!-- JS ilə dəyişdirilir -->
+          <h3 id="modalTitle" class="text-lg font-bold"></h3>
+
+          <!-- Bağlama düyməsi -->
+          <button id="modalClose">
+
+            <!-- X iconu -->
+            <i class="fa-solid fa-x"></i>
+
+          </button>
+
+        </div>
+
+        <!-- Modal body hissəsi -->
+        <!-- İstifadəçi detalları buraya gəlir -->
+        <div id="modalBody" class="p-3"></div>
+
+      </div>
+    </div>
+
+    <!-- JavaScript faylı -->
+    <!-- type="module" -->
+    <!-- import/export istifadə etmək üçün vacibdir -->
+    <script type="module" src="./assets/js/script.js"></script>
+
+  </body>
+</html>
